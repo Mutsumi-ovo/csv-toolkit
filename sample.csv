@@ -1,0 +1,5 @@
+URL handle,Title,SKU,Price,Inventory quantity
+blue-mug,Blue Mug, mug-001 ,$12.99,40
+blue-mug,Blue Mug,MUG-001,12.99,
+red-plate,,PLATE-002,0,15
+green-bowl,Green Bowl,,18.50,7

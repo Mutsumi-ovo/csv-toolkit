@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mutsumi-ovo.github.io/csv-toolkit/sitemap.xml

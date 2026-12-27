@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free CSV Cleaner - Trim Spaces, Fix SKUs & Prices Online</title><meta name="description" content="Free online CSV cleaner for e-commerce catalogs: trim whitespace, uppercase SKUs, normalise prices to plain numbers, remove empty and duplicate rows, download UTF-8 CSV. Private - runs in your browser.">
+<link rel="canonical" href="https://mutsumi-ovo.github.io/csv-toolkit/csv-cleaner.html"><link rel="stylesheet" href="assets/style.css"></head>
+<body data-tool="cleaner"><header class="site"><div class="wrap"><a class="brand" href="index.html">CSV Cleanup Tools</a><nav>
+<a href="csv-validator.html">CSV Validator</a><a href="csv-cleaner.html">CSV Cleaner</a><a href="duplicate-sku-checker.html">Duplicate SKU Checker</a><a href="csv-to-json.html">CSV ⇄ JSON</a></nav></div></header><main class="wrap"><h1>CSV Cleaner</h1>
+<p class="lede">Clean a messy supplier or catalog CSV: trims leading/trailing spaces, uppercases SKUs, turns prices like <code>$1,299.00</code> into <code>1299.00</code>, and removes empty rows.</p><div class="privacy"><strong>Private by design:</strong> your file is processed entirely in your browser. Nothing is uploaded to a server.</div>
+<div class="toolbox"><label><strong>Choose a file</strong><br><input type="file" id="file" accept=".csv,text/csv,text/plain"></label>
+<textarea id="input" aria-label="Paste CSV text here" placeholder="...or paste CSV text here"></textarea><div class="row"><label class="chk"><input type="checkbox" id="dedupe"> Also remove exact duplicate rows</label></div>
+<div class="row"><button class="btn" id="run">Run</button><button class="btn secondary" id="sample">Try the sample (fictional data)</button></div>
+<div id="output"></div></div><h2>What it will not do</h2>
+<p>The cleaner never invents data. Missing SKUs, duplicate SKUs and blank inventory are flagged in the remaining-issues count, not silently filled in - those need a human decision. That is exactly what the paid cleanup below covers.</p><section class="cta"><h2>Want a human to clean the whole file?</h2>
+<p>These free tools catch the obvious problems. For a full pre-import cleanup - header mapping to your platform's current template, SKU/inventory reconciliation, an issues list and a change log - send me your file. <strong>First 20 rows cleaned free</strong>, no store password needed, ever.</p>
+<div class="pricing">
+<div class="plan"><div class="price">$35</div><p>Starter<br>Up to 500 rows, 2-day delivery</p></div>
+<div class="plan"><div class="price">$85</div><p>Standard<br>Up to 2,000 rows, 3-day delivery</p></div>
+<div class="plan"><div class="price">$180</div><p>Premium<br>3 files / up to 5,000 rows, 5-day delivery</p></div>
+</div>
+<p>Email: <a href="mailto:wakabamutsumi01140@gmail.com?subject=Free%20first-20-rows%20CSV%20cleanup">wakabamutsumi01140@gmail.com</a> &middot; Sample work (fictional sample data, not a real client case): <a href="https://mutsumi-ovo.github.io/csv-cleanup-portfolio/">mutsumi-ovo.github.io/csv-cleanup-portfolio</a></p></section></main><footer class="site">Free browser-based CSV tools for e-commerce sellers. Your files are processed locally and never uploaded. Sample data on this site is fictional. &middot; <a href="mailto:wakabamutsumi01140@gmail.com">wakabamutsumi01140@gmail.com</a></footer>
+<script src="assets/tools.js"></script><script src="assets/ui.js"></script></body></html>

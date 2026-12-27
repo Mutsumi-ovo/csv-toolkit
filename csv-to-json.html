@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSV to JSON & JSON to CSV Converter (Free, Private)</title><meta name="description" content="Free CSV to JSON and JSON to CSV converter for product data. Handles quoted commas and embedded line breaks. Runs entirely in your browser - nothing is uploaded.">
+<link rel="canonical" href="https://mutsumi-ovo.github.io/csv-toolkit/csv-to-json.html"><link rel="stylesheet" href="assets/style.css"></head>
+<body data-tool="json"><header class="site"><div class="wrap"><a class="brand" href="index.html">CSV Cleanup Tools</a><nav>
+<a href="csv-validator.html">CSV Validator</a><a href="csv-cleaner.html">CSV Cleaner</a><a href="duplicate-sku-checker.html">Duplicate SKU Checker</a><a href="csv-to-json.html">CSV ⇄ JSON</a></nav></div></header><main class="wrap"><h1>CSV ⇄ JSON Converter</h1>
+<p class="lede">Convert product data between CSV and JSON in both directions. Quoted commas, embedded line breaks and UTF-8 text are handled correctly.</p><div class="privacy"><strong>Private by design:</strong> your file is processed entirely in your browser. Nothing is uploaded to a server.</div>
+<div class="toolbox"><label><strong>Choose a file</strong><br><input type="file" id="file" accept=".csv,.json,text/csv,application/json,text/plain"></label>
+<textarea id="input" aria-label="Paste CSV or JSON text here" placeholder="...or paste CSV / JSON text here"></textarea><div class="row"><label class="chk"><input type="radio" name="mode" value="csv2json" checked> CSV → JSON</label><label class="chk"><input type="radio" name="mode" value="json2csv"> JSON → CSV</label></div>
+<div class="row"><button class="btn" id="run">Run</button><button class="btn secondary" id="sample">Try the sample (fictional data)</button></div>
+<div id="output"></div></div><p class="muted">JSON input must be an array of objects, e.g. <code>[{"sku":"MUG-001","price":"12.99"}]</code>. Nested objects are kept as JSON text in the cell.</p><section class="cta"><h2>Want a human to clean the whole file?</h2>
+<p>These free tools catch the obvious problems. For a full pre-import cleanup - header mapping to your platform's current template, SKU/inventory reconciliation, an issues list and a change log - send me your file. <strong>First 20 rows cleaned free</strong>, no store password needed, ever.</p>
+<div class="pricing">
+<div class="plan"><div class="price">$35</div><p>Starter<br>Up to 500 rows, 2-day delivery</p></div>
+<div class="plan"><div class="price">$85</div><p>Standard<br>Up to 2,000 rows, 3-day delivery</p></div>
+<div class="plan"><div class="price">$180</div><p>Premium<br>3 files / up to 5,000 rows, 5-day delivery</p></div>
+</div>
+<p>Email: <a href="mailto:wakabamutsumi01140@gmail.com?subject=Free%20first-20-rows%20CSV%20cleanup">wakabamutsumi01140@gmail.com</a> &middot; Sample work (fictional sample data, not a real client case): <a href="https://mutsumi-ovo.github.io/csv-cleanup-portfolio/">mutsumi-ovo.github.io/csv-cleanup-portfolio</a></p></section></main><footer class="site">Free browser-based CSV tools for e-commerce sellers. Your files are processed locally and never uploaded. Sample data on this site is fictional. &middot; <a href="mailto:wakabamutsumi01140@gmail.com">wakabamutsumi01140@gmail.com</a></footer>
+<script src="assets/tools.js"></script><script src="assets/ui.js"></script></body></html>
